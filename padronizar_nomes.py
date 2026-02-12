@@ -14,4 +14,5 @@ with open ("nomes_padronizados.txt", "w", encoding= "utf-8") as arquivo_saida:
 
 
         print("Arquivo criado com sucesso!")
+
         
